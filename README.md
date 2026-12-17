@@ -1,1 +1,1 @@
-# dev-hospital-management
+# patient-management
